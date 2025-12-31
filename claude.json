@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "notebooklm": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["d:\\nlm\\dist\\index.js"]
+    }
+  }
+}
